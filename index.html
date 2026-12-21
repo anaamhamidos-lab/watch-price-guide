@@ -1,0 +1,198 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>دليل أثمنة الساعات</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Noto Sans Arabic','Noto Sans Arabic UI',system-ui,-apple-system,'Segoe UI',sans-serif;background:#F4F5F7;color:#0F172A;direction:rtl;line-height:1.45}
+.app{max-width:480px;margin:0 auto;padding:16px 18px calc(74px + env(safe-area-inset-bottom));min-height:100dvh}
+.app>*{flex-shrink:0}
+header{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.logo{width:40px;height:40px;border-radius:12px;background:#B42318;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.logo svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round}
+h1{font-size:18px;font-weight:700;letter-spacing:-.3px;line-height:1.2}
+header p{font-size:11.5px;color:#6B7280;margin-top:2px}
+.search{height:58px;background:#fff;border:1px solid #E3E6EB;border-radius:17px;display:flex;align-items:center;gap:8px;padding:0 14px;transition:border-color .15s}
+.search:focus-within{border-color:#B42318;box-shadow:0 0 0 3px rgba(180,35,24,.12)}
+.search svg{width:18px;height:18px;stroke:#8A9099;fill:none;stroke-width:2}
+.search input{border:0;outline:0;flex:1 1 auto;min-width:0;font-family:inherit;font-size:15.5px;background:transparent}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-size:12.5px;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid #E7E9EE;color:#374151;cursor:pointer}
+.chip.on{background:#B42318;border-color:#B42318;color:#fff;font-weight:700}
+.sect{font-size:12.5px;font-weight:600;color:#374151;margin:14px 2px 8px;display:flex;justify-content:space-between;align-items:center}
+.sect span{font-size:11px;color:#8A9099;font-weight:400}
+.list{display:flex;flex-direction:column;gap:8px}
+.row{background:#fff;border:1px solid #ECEEF2;border-radius:15px;padding:11px 12px;display:flex;align-items:center;gap:10px;cursor:pointer}
+.row .t{flex:1;min-width:0}
+.row .b{font-size:10.5px;color:#8A9099;letter-spacing:.4px}
+.row .m{font-size:14px;font-weight:700;margin-top:1px}
+.row .p{font-size:11.5px;color:#6B7280;margin-top:2px}
+.row .v{font-size:11px;font-weight:700;padding:4px 9px;border-radius:99px;flex:0 0 auto}
+.v.have{background:#DCFCE7;color:#15803D}.v.no{background:#F1F2F4;color:#6B7280}
+.empty{font-size:12px;color:#8A9099;text-align:center;padding:24px 8px}
+.back{width:34px;height:34px;border-radius:11px;background:#fff;border:1px solid #E7E9EE;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.back svg{width:18px;height:18px;stroke:#111827;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vhead{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.vhead h2{font-size:15px;font-weight:700}
+.card{background:#fff;border:1px solid #ECEEF2;border-radius:18px;padding:14px;margin-bottom:10px}
+.card h3{font-size:17px;font-weight:700}
+.card .meta{font-size:11.5px;color:#8A9099;margin-top:3px}
+.kv{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;border-bottom:1px dashed #EEF0F3}
+.kv:last-child{border:0}
+.kv b{font-weight:600;color:#6B7280}
+.range{font-size:26px;font-weight:800;color:#0F172A;letter-spacing:-.5px}
+.rnote{font-size:11px;color:#8A9099;margin-top:4px}
+.src{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#B42318;text-decoration:none;margin-top:8px;font-weight:600}
+.state{display:flex;align-items:center;gap:9px;padding:9px 0;border-top:1px dashed #EEF0F3;font-size:12.5px}
+.state .lbl{flex:1;color:#374151}
+.state .val{font-weight:700;color:#6B7280;font-size:12px}
+.na{background:#F1F2F4;color:#6B7280;border-radius:12px;padding:12px;text-align:center;font-size:13px;font-weight:700}
+.check{display:flex;gap:9px;font-size:12.5px;padding:8px 0;border-top:1px dashed #EEF0F3;line-height:1.5}
+.check:first-child{border:0}
+.num{width:20px;height:20px;border-radius:99px;background:#FDECEA;color:#B42318;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.btn{width:100%;height:52px;border:0;border-radius:16px;background:#B42318;color:#fff;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;margin-top:4px}
+.ghost{width:100%;height:46px;border:1px solid #E3E6EB;background:#fff;border-radius:14px;color:#B42318;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.mine{background:#fff;border:1px solid #ECEEF2;border-radius:16px;padding:12px;display:flex;gap:11px;align-items:center;margin-bottom:9px}
+.mine img{width:52px;height:52px;border-radius:12px;object-fit:cover;background:#F1F2F4}
+.mine .n{font-size:13.5px;font-weight:700}
+.mine .d{font-size:11px;color:#8A9099;margin-top:3px}
+.warn{background:#FFF7ED;border:1px solid #FED7AA;color:#7C2D12;font-size:11.5px;border-radius:10px;padding:6px 9px;margin-top:6px;display:inline-block}
+.form{display:flex;flex-direction:column;gap:8px}
+.form input{height:48px;border:1px solid #E3E6EB;border-radius:13px;padding:0 12px;font-family:inherit;font-size:14px;background:#fff}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ECEEF2;display:flex;justify-content:center;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));max-width:480px;margin:0 auto}
+.nav button{flex:1;height:46px;border:0;background:transparent;color:#8A9099;font-family:inherit;font-size:12.5px;font-weight:700;border-radius:12px;cursor:pointer}
+.nav button.on{background:#FDECEA;color:#B42318}
+.foot{font-size:10.5px;color:#8A9099;text-align:center;margin-top:14px;line-height:1.6}
+.hidden{display:none!important}
+</style></head><body>
+<div class="app">
+ <div id="home">
+  <header><div class="logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></div>
+   <div><h1>دليل أثمنة الساعات</h1><p>سوق المغرب · أسعار حقيقية بمصدرها</p></div></header>
+  <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+   <input id="q" placeholder="ماركة، موديل ولا رقم المرجع" autocomplete="off"></div>
+  <div class="chips" id="chips"></div>
+  <div class="sect"><b id="sectTitle">الموديلات</b><span id="sectCount"></span></div>
+  <div class="list" id="list"></div>
+  <p class="foot">الأثمنة من إعلانات معروضة، ماشي مبيوعة · المصدر و التاريخ مع كل موديل</p>
+ </div>
+
+ <div id="detail" class="hidden">
+  <div class="vhead"><div class="back" id="backBtn"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><h2 id="dTitle"></h2></div>
+  <div id="dBody"></div>
+ </div>
+
+ <div id="mine" class="hidden">
+  <header><div class="logo"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="4"/><path d="M12 9v3l2 1.5"/></svg></div>
+   <div><h1>ساعاتي</h1><p>شنو شريتي و بشحال كتعرضو</p></div></header>
+  <div id="mineList"></div>
+  <div class="card"><h3 style="font-size:14px;margin-bottom:10px">زيد ساعة</h3>
+   <div class="form">
+    <input id="mName" placeholder="الموديل (مثال: Seiko SKX007)">
+    <input id="mPaid" inputmode="decimal" placeholder="شريتها بـ (درهم)">
+    <input id="mAsk" inputmode="decimal" placeholder="كتعرضها بـ (درهم)">
+    <input id="mPhoto" type="file" accept="image/*" style="height:auto;padding:10px">
+    <button class="btn" id="addBtn">زيدها</button>
+   </div>
+  </div>
+ </div>
+</div>
+<div class="nav"><button id="navHome" class="on">البحث</button><button id="navMine">ساعاتي</button></div>
+<script>
+var DATA={"models": [{"id": "seiko-skx007", "brand": "Seiko", "model": "SKX007", "ref": "7S26-0020", "years": "1996–2019", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": {"lo": 203, "hi": 691, "cur": "$", "n": 30, "listings": 58, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=seiko%20skx007&dosearch=true&searchexplain=1"}}, {"id": "seiko-snk809", "brand": "Seiko", "model": "SNK809", "ref": "7S26-02J0", "years": "2008–2022", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": {"lo": 38, "hi": 346, "cur": "$", "n": 20, "listings": 12, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=seiko%20snk809&dosearch=true&searchexplain=1"}}, {"id": "seiko-srpd55", "brand": "Seiko", "model": "SRPD55 (5 Sports)", "ref": "4R36-07G0", "years": "2019–", "movement": "أوتوماتيك 4R36", "ck": "seiko", "price": {"lo": 32, "hi": 795, "cur": "$", "n": 30, "listings": 26, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=seiko%20srpd55&dosearch=true&searchexplain=1"}}, {"id": "seiko-skx009", "brand": "Seiko", "model": "SKX009", "ref": "7S26-0020", "years": "1996–2019", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": null}, {"id": "seiko-snxs79", "brand": "Seiko", "model": "SNXS79", "ref": "7S26-05B0", "years": "2000s", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": null}, {"id": "seiko-7009", "brand": "Seiko", "model": "Seiko 5 7009", "ref": "7009A", "years": "1970s–80s", "movement": "أوتوماتيك 7009", "ck": "seiko", "price": null}, {"id": "casio-f91w", "brand": "Casio", "model": "F-91W", "ref": "F91", "years": "1989–", "movement": "كوارتز ديچيتال", "ck": "casio", "price": {"lo": 30, "hi": 124, "cur": "$", "n": 30, "listings": 51, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=casio%20f-91w&dosearch=true&searchexplain=1"}}, {"id": "casio-dw5600", "brand": "Casio", "model": "G-Shock DW-5600", "ref": "DW-5600", "years": "1987–", "movement": "كوارتز ديچيتال", "ck": "casio", "price": {"lo": 38, "hi": 384, "cur": "$", "n": 30, "listings": 296, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=casio%20g-shock%20dw-5600&dosearch=true&searchexplain=1"}}, {"id": "casio-mdv106", "brand": "Casio", "model": "MDV106 (Duro)", "ref": "MDV106", "years": "2010s–", "movement": "كوارتز", "ck": "casio", "price": {"lo": 16, "hi": 134, "cur": "$", "n": 22, "listings": 15, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=casio%20mdv106&dosearch=true&searchexplain=1"}}, {"id": "casio-a158w", "brand": "Casio", "model": "A158W", "ref": "A158", "years": "1980s–", "movement": "كوارتز ديچيتال", "ck": "casio", "price": null}, {"id": "casio-mq24", "brand": "Casio", "model": "MQ-24", "ref": "MQ-24", "years": "2000s–", "movement": "كوارتز", "ck": "casio", "price": null}, {"id": "orient-bambino", "brand": "Orient", "model": "Bambino", "ref": "FAC0000x", "years": "2012–", "movement": "أوتوماتيك F6724", "ck": "orient", "price": {"lo": 29, "hi": 236, "cur": "$", "n": 30, "listings": 699, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=orient%20bambino&dosearch=true&searchexplain=1"}}, {"id": "orient-ray2", "brand": "Orient", "model": "Ray II", "ref": "FAA0200", "years": "2016–", "movement": "أوتوماتيك F6922", "ck": "orient", "price": {"lo": 100, "hi": 428, "cur": "$", "n": 16, "listings": 13, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=orient%20ray%20ii&dosearch=true&searchexplain=1"}}, {"id": "orient-mako2", "brand": "Orient", "model": "Mako II", "ref": "FAA0200", "years": "2016–", "movement": "أوتوماتيك F6922", "ck": "orient", "price": null}, {"id": "citizen-ny0040", "brand": "Citizen", "model": "NY0040 Promaster", "ref": "NY0040", "years": "1990s–", "movement": "أوتوماتيك 8203", "ck": "citizen", "price": {"lo": 54, "hi": 295, "cur": "$", "n": 30, "listings": 39, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=citizen%20ny0040&dosearch=true&searchexplain=1"}}, {"id": "citizen-bm8180", "brand": "Citizen", "model": "BM8180 Eco-Drive", "ref": "BM8180", "years": "2000s–", "movement": "إيكو درايف", "ck": "citizen", "price": null}, {"id": "citizen-eagle7", "brand": "Citizen", "model": "Eagle 7", "ref": "8200", "years": "1970s–80s", "movement": "أوتوماتيك 8200", "ck": "citizen", "price": null}, {"id": "vostok-amphibia", "brand": "Vostok", "model": "Amphibia", "ref": "420/710", "years": "1980s–", "movement": "أوتوماتيك 2416B", "ck": "vostok", "price": {"lo": 100, "hi": 279, "cur": "$", "n": 30, "listings": 101, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=vostok%20amphibia&dosearch=true&searchexplain=1"}}, {"id": "vostok-komandirskie", "brand": "Vostok", "model": "Komandirskie", "ref": "2414", "years": "1980s–", "movement": "يدوي/أوتوماتيك", "ck": "vostok", "price": null}, {"id": "invicta-8926", "brand": "Invicta", "model": "Pro Diver 8926", "ref": "8926", "years": "1990s–", "movement": "أوتوماتيك NH35", "ck": "invicta", "price": {"lo": 38, "hi": 200, "cur": "$", "n": 30, "listings": 46, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=invicta%20pro%20diver&dosearch=true&searchexplain=1"}}, {"id": "ruhla-vintage", "brand": "Ruhla", "model": "Ruhla (GDR)", "ref": "UMF 24/26", "years": "1960s–80s", "movement": "يدوي", "ck": "ruhla", "price": null}, {"id": "ruhla-digital", "brand": "Ruhla", "model": "Ruhla Digital", "ref": "—", "years": "1970s–80s", "movement": "كوارتز ديچيتال", "ck": "ruhla", "price": null}, {"id": "omega-seamaster-v", "brand": "Omega", "model": "Seamaster Vintage", "ref": "5xx / 6xx", "years": "1950s–70s", "movement": "أوتوماتيك/يدوي", "ck": "swiss", "price": null}, {"id": "tissot-pr516", "brand": "Tissot", "model": "PR 516", "ref": "781", "years": "1960s–70s", "movement": "أوتوماتيك", "ck": "swiss", "price": null}, {"id": "certina-ds", "brand": "Certina", "model": "DS", "ref": "25-651", "years": "1960s–70s", "movement": "أوتوماتيك", "ck": "swiss", "price": null}, {"id": "enicar-sherpa", "brand": "Enicar", "model": "Sherpa", "ref": "AR 1145", "years": "1960s", "movement": "أوتوماتيك", "ck": "swiss", "price": null}, {"id": "rolex-sub-fake", "brand": "Rolex", "model": "Submariner (نسخة مقلدة)", "ref": "—", "years": "—", "movement": "—", "ck": "fake", "price": null}, {"id": "omega-speed-fake", "brand": "Omega", "model": "Speedmaster (نسخة مقلدة)", "ref": "—", "years": "—", "movement": "—", "ck": "fake", "price": null}, {"id": "cartier-santos-fake", "brand": "Cartier", "model": "Santos (نسخة مقلدة)", "ref": "—", "years": "—", "movement": "—", "ck": "fake", "price": null}, {"id": "tag-carrera", "brand": "TAG Heuer", "model": "Carrera", "ref": "—", "years": "1990s–", "movement": "أوتوماتيك/كوارتز", "ck": "fake", "price": null}], "checks": {"seiko": ["الديال: كتابة SEIKO و AUTOMATIC و عدد الجواهر مصفوفة بدقة، بلا خشونة فالطبعة.", "الظهر: رقم المرجع مطبوع، مثال 7S26-0020، ورقم السيريال على الحد.", "الحركة: 7S26 / 4R36 مطبوع على الروتور، ماشي لاصق ولا محفور باليد.", "الكورونة: فـ SKX الأصلية الكورونة بلا لوگو وكتدور بسلاسة.", "اللوم: Lumibrite أصلي كيشعل بسرعة وكيبقى، والتقليد كيبان باهت.", "السيريال: أول رقم كيدل على السنة والشهر، قارنو مع المرجع."], "casio": ["الديال: كتابة CASIO حادة ومسافات منتظمة، و WR مطبوعة ماشي لاصقة.", "الظهر: 4 براغي فـ G-Shock، والكتابة محفورة ماشي مطبوعة بالحبر.", "البيپ والإضاءة: الصوت ضعيف ومضبوط، والإضاءة خضراء موحدة.", "الأزرار: كترجع بسرعة وبلا خشونة.", "الوزن والريزين: أصلي خفيف وماشي لامع بزاف.", "رقم الموديل على الظهر كيطابق اللي فالعلبة."], "orient": ["الديال: شعار Orient مطبوع بدقة، والكتابة مصفوفة.", "الحركة: F6724 / F6922 مطبوعة على الروتور.", "الكورونة: مسننة بدقة وفـ 3 عشية.", "العقارب والمؤشرات: مطبقة ماشي مرسومة.", "الظهر: زجاج معدني فـ الدايفر والكتابة محفورة.", "السيريال على الحد الأخير، قارنو مع العلبة."], "citizen": ["الديال: شعار Citizen والتكنولوجيا مطبوعة بدقة.", "الحركة: 8203 / 8200 محفورة، والروتور عليه كتابة واضحة.", "Eco-Drive: الخلية تحت الديال كتبان كشبكة دقيقة.", "الظهر: أرقام الموديل محفورة ومطابقة.", "اللوم: كيشعل بسرعة.", "السيريال والضمان كيتطابقو."], "vostok": ["الديال: كتابة Vostok بخط روسي واضح.", "الحركة: 2416B / 2414 محفورة، ماشي حركة صينية.", "الكورونة: فـ Amphibia فـ 3 عشية وكتقفل.", "الظهر: غطاء معدني بحلقة والكتابة سيريلية محفورة.", "الوزن: ثقيل، والتقليد خفيف.", "تفاصيل الديال (سفينة، غواص) مطبوعة بدقة."], "invicta": ["الديال: الشعار والكتابة بدقة، بلا أخطاء إملائية.", "الحركة: NH35A ديال سايكو كتبان على الروتور.", "الظهر: محفور برقم الموديل 8926.", "الوزن: ستيل ثقيل.", "البيزل: كيدور بـ 120 نقرة بلا لعب.", "الكارت والعلبة الأصلية."], "ruhla": ["الديال: كتابة Ruhla / UMF بخط ألماني شرقي قديم.", "الحركة: UMF 24/26 نحيفة بزاف.", "الظهر: كتابة GDR محفورة.", "الكيس: كروم رقيق، الصدأ علامة مقلدة.", "العقارب رقيقة ومتوازية بلا لوم.", "الوزن خفيف بزاف."], "swiss": ["الديال: خط العلامة أصلي بلا أخطاء.", "الحركة: رقم الكاليبر محفور على الجسر.", "الظهر: الكتابة داخل الغطاء محفورة.", "العقارب مطابقة للعصر.", "الكريستال أكريليك ولا زجاج أصلي.", "السيريال والكاليبر قارنهم مع قواعد البيانات."], "fake": ["الوزن: الأصلي ثقيل ومتوازن، التقليد خفيف.", "الديال: الطبعة والمسافات واللوگو، كارن مع الصورة الرسمية.", "الحركة: النسخ المقلدة كتستعمل حركات رخيصة.", "الظهر: الحفر والسيريال، الأصلي محفور ماشي مطبوع.", "الكيس: جودة الستيل والحواف.", "السعر المنخفض بزاف على السوق إشارة حمراء."]}, "built": "2026-12-21"};
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(m){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]})}
+var state={q:'',brand:'',view:'home'};
+var BRANDS=[['','الكل'],['Seiko','Seiko'],['Casio','Casio'],['Orient','Orient'],['Citizen','Citizen'],['Ruhla','Ruhla'],['Vostok','Vostok'],['Invicta','Invicta'],['Rolex','Rolex'],['Omega','Omega'],['Cartier','Cartier'],['TAG Heuer','TAG Heuer'],['Tissot','Tissot'],['Certina','Certina'],['Enicar','Enicar']];
+function matches(m){
+  if(state.brand && m.brand!==state.brand) return false;
+  if(!state.q) return true;
+  var q=state.q.toLowerCase();
+  return (m.brand+' '+m.model+' '+m.ref+' '+m.years).toLowerCase().indexOf(q)>=0;
+}
+function renderChips(){
+  $('chips').innerHTML=BRANDS.map(function(b){
+    return '<div class="chip'+(state.brand===b[0]?' on':'')+'" data-b="'+esc(b[0])+'">'+esc(b[1])+'</div>';
+  }).join('');
+  Array.prototype.forEach.call($('chips').querySelectorAll('.chip'),function(el){
+    el.onclick=function(){ state.brand=el.getAttribute('data-b'); renderChips(); renderList(); };
+  });
+}
+function renderList(){
+  var ms=DATA.models.filter(matches);
+  $('sectCount').textContent=ms.length+' موديل';
+  $('list').innerHTML = ms.length? ms.map(function(m){
+    var p=m.price;
+    return '<div class="row" data-id="'+esc(m.id)+'">'+
+      '<div class="t"><div class="b">'+esc(m.brand)+'</div><div class="m">'+esc(m.model)+'</div>'+
+      '<div class="p">'+(p? (p.cur+p.lo+' – '+p.cur+p.hi+' · '+p.listings+' إعلان') : 'ما عندناش أرقام')+'</div></div>'+
+      '<div class="v '+(p?'have':'no')+'">'+(p?'عندنا':'ما كاينش')+'</div></div>';
+  }).join('') : '<div class="empty">ما لقيناش شي حاجة بهاد الاسم. جرب ماركة ولا رقم مرجع.</div>';
+  Array.prototype.forEach.call($('list').querySelectorAll('.row'),function(el){
+    el.onclick=function(){ openDetail(el.getAttribute('data-id')); };
+  });
+}
+function openDetail(id){
+  var m=DATA.models.filter(function(x){return x.id===id})[0]; if(!m) return;
+  $('dTitle').textContent=m.brand;
+  var checks=(DATA.checks[m.ck]||[]).map(function(c,i){return '<div class="check"><span class="num">'+(i+1)+'</span><span>'+esc(c)+'</span></div>'}).join('');
+  var priceBlock;
+  if(m.price){
+    var p=m.price;
+    priceBlock='<div class="card"><div class="range">'+p.cur+p.lo+' – '+p.cur+p.hi+'</div>'+
+      '<div class="rnote">'+p.listings+' إعلان معروض فـ '+esc(p.src)+' · كنّاخدو النطاق من '+p.n+' ثمن · '+esc(p.date)+'</div>'+
+      '<a class="src" target="_blank" rel="noopener" href="'+esc(p.url)+'">شوف الإعلانات فـ '+esc(p.src)+' ↗</a>'+
+      '<div style="margin-top:12px">'+
+        '<div class="state"><span class="lbl">كيفما لقيتها، ما خداماش</span><span class="val">ما عندناش أرقام مبيوعة</span></div>'+
+        '<div class="state"><span class="lbl">خدامة، مهلوكة</span><span class="val">ما عندناش أرقام مبيوعة</span></div>'+
+        '<div class="state"><span class="lbl">خدامة، حالة مزيانة</span><span class="val">ما عندناش أرقام مبيوعة</span></div>'+
+      '</div></div>';
+  } else {
+    priceBlock='<div class="card"><div class="na">ما عندناش أرقام</div><div class="rnote" style="text-align:center">ما لقيناش إعلانات معروضة كافيين لهاد الموديل باش نعطيو نطاق. ما كنخترعوش ثمن.</div></div>';
+  }
+  $('dBody').innerHTML='<div class="card"><h3>'+esc(m.brand)+' '+esc(m.model)+'</h3><div class="meta">'+esc(m.ref)+' · '+esc(m.years)+'</div>'+
+    '<div style="margin-top:10px"><div class="kv"><b>الحركة</b><span>'+esc(m.movement)+'</span></div>'+
+    '<div class="kv"><b>المرجع</b><span>'+esc(m.ref)+'</span></div>'+
+    '<div class="kv"><b>سنوات الصنع</b><span>'+esc(m.years)+'</span></div></div></div>'+
+    priceBlock+
+    '<div class="card"><h3 style="font-size:14px;margin-bottom:6px">شنو تشيك بيدك (خاص بهاد الماركة)</h3>'+checks+'</div>'+
+    '<button class="ghost" id="addFromDetail">زيدها لساعاتي</button>';
+  $('addFromDetail').onclick=function(){ showMine(); $('mName').value=m.brand+' '+m.model; $('mName').focus(); };
+  $('home').classList.add('hidden'); $('mine').classList.add('hidden'); $('detail').classList.remove('hidden'); window.scrollTo(0,0);
+  setNav('home');
+}
+function setNav(v){
+  $('navHome').className = v==='home'?'on':'';
+  $('navMine').className = v==='mine'?'on':'';
+}
+function showHome(){ $('detail').classList.add('hidden'); $('mine').classList.add('hidden'); $('home').classList.remove('hidden'); setNav('home'); window.scrollTo(0,0); }
+function showMine(){ $('detail').classList.add('hidden'); $('home').classList.add('hidden'); $('mine').classList.remove('hidden'); setNav('mine'); renderMine(); window.scrollTo(0,0); }
+var MKEY='wpg_mine_v1';
+function loadMine(){ try{ return JSON.parse(localStorage.getItem(MKEY)||'[]') }catch(e){ return [] } }
+function saveMine(a){ try{ localStorage.setItem(MKEY,JSON.stringify(a)) }catch(e){} }
+function days(d){ return Math.floor((Date.now()-d)/86400000) }
+function renderMine(){
+  var a=loadMine();
+  if(!a.length){ $('mineList').innerHTML='<div class="empty">مازال ما زدتي حتى ساعة.</div>'; return }
+  $('mineList').innerHTML=a.map(function(w){
+    var d=days(w.ts), warn = d>30 ? '<div class="warn">عندك '+d+' يوم ما تباعتش. نزّل الثمن ولا عاود شوف السوق.</div>' : '';
+    return '<div class="mine">'+(w.photo?'<img src="'+w.photo+'" alt="">':'<img alt="">')+
+      '<div style="flex:1;min-width:0"><div class="n">'+esc(w.name)+'</div>'+
+      '<div class="d">شريتها: '+esc(w.paid||'—')+' د.م · كتعرضها: '+esc(w.ask||'—')+' د.م · '+d+' يوم</div>'+warn+'</div></div>';
+  }).join('');
+}
+$('addBtn').onclick=function(){
+  var name=$('mName').value.trim(); if(!name){ $('mName').focus(); return }
+  var f=$('mPhoto').files&&$('mPhoto').files[0];
+  function push(photo){
+    var a=loadMine(); a.unshift({name:name,paid:$('mPaid').value.trim(),ask:$('mAsk').value.trim(),photo:photo||'',ts:Date.now()});
+    saveMine(a); $('mName').value=''; $('mPaid').value=''; $('mAsk').value=''; $('mPhoto').value=''; renderMine();
+  }
+  if(f){ var r=new FileReader(); r.onload=function(){ push(r.result) }; r.readAsDataURL(f) } else push('');
+};
+$('q').addEventListener('input',function(){ state.q=this.value.trim(); renderList(); });
+$('backBtn').onclick=showHome;
+$('navHome').onclick=showHome;
+$('navMine').onclick=showMine;
+renderChips(); renderList();
+</script></body></html>
