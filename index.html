@@ -46,6 +46,12 @@ header p{font-size:11.5px;color:#6B7280;margin-top:2px}
 .state{display:flex;align-items:center;gap:9px;padding:9px 0;border-top:1px dashed #EEF0F3;font-size:12.5px}
 .state .lbl{flex:1;color:#374151}
 .state .val{font-weight:700;color:#6B7280;font-size:12px}
+.row .p2{font-size:11px;color:#8A9099;margin-top:1px;direction:rtl}
+.mad{font-size:15px;font-weight:800;color:#B42318;margin-top:6px;direction:rtl}
+.fx{font-size:10.5px;color:#98A0AA;margin-top:2px;direction:rtl}
+.sold{margin-top:12px;padding-top:10px;border-top:1px solid #EEF0F3;font-size:12.5px;color:#111827}
+.sold .big{font-weight:800;font-size:15px}
+.sold a{color:#B42318;font-weight:600;text-decoration:none}
 .na{background:#F1F2F4;color:#6B7280;border-radius:12px;padding:12px;text-align:center;font-size:13px;font-weight:700}
 .check{display:flex;gap:9px;font-size:12.5px;padding:8px 0;border-top:1px dashed #EEF0F3;line-height:1.5}
 .check:first-child{border:0}
@@ -99,8 +105,548 @@ header p{font-size:11.5px;color:#6B7280;margin-top:2px}
 </div>
 <div class="nav"><button id="navHome" class="on">البحث</button><button id="navMine">ساعاتي</button></div>
 <script>
-var DATA={"models": [{"id": "seiko-skx007", "brand": "Seiko", "model": "SKX007", "ref": "7S26-0020", "years": "1996–2019", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": {"lo": 203, "hi": 691, "cur": "$", "n": 30, "listings": 58, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=seiko%20skx007&dosearch=true&searchexplain=1"}}, {"id": "seiko-snk809", "brand": "Seiko", "model": "SNK809", "ref": "7S26-02J0", "years": "2008–2022", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": {"lo": 38, "hi": 346, "cur": "$", "n": 20, "listings": 12, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=seiko%20snk809&dosearch=true&searchexplain=1"}}, {"id": "seiko-srpd55", "brand": "Seiko", "model": "SRPD55 (5 Sports)", "ref": "4R36-07G0", "years": "2019–", "movement": "أوتوماتيك 4R36", "ck": "seiko", "price": {"lo": 32, "hi": 795, "cur": "$", "n": 30, "listings": 26, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=seiko%20srpd55&dosearch=true&searchexplain=1"}}, {"id": "seiko-skx009", "brand": "Seiko", "model": "SKX009", "ref": "7S26-0020", "years": "1996–2019", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": null}, {"id": "seiko-snxs79", "brand": "Seiko", "model": "SNXS79", "ref": "7S26-05B0", "years": "2000s", "movement": "أوتوماتيك 7S26", "ck": "seiko", "price": null}, {"id": "seiko-7009", "brand": "Seiko", "model": "Seiko 5 7009", "ref": "7009A", "years": "1970s–80s", "movement": "أوتوماتيك 7009", "ck": "seiko", "price": null}, {"id": "casio-f91w", "brand": "Casio", "model": "F-91W", "ref": "F91", "years": "1989–", "movement": "كوارتز ديچيتال", "ck": "casio", "price": {"lo": 30, "hi": 124, "cur": "$", "n": 30, "listings": 51, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=casio%20f-91w&dosearch=true&searchexplain=1"}}, {"id": "casio-dw5600", "brand": "Casio", "model": "G-Shock DW-5600", "ref": "DW-5600", "years": "1987–", "movement": "كوارتز ديچيتال", "ck": "casio", "price": {"lo": 38, "hi": 384, "cur": "$", "n": 30, "listings": 296, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=casio%20g-shock%20dw-5600&dosearch=true&searchexplain=1"}}, {"id": "casio-mdv106", "brand": "Casio", "model": "MDV106 (Duro)", "ref": "MDV106", "years": "2010s–", "movement": "كوارتز", "ck": "casio", "price": {"lo": 16, "hi": 134, "cur": "$", "n": 22, "listings": 15, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=casio%20mdv106&dosearch=true&searchexplain=1"}}, {"id": "casio-a158w", "brand": "Casio", "model": "A158W", "ref": "A158", "years": "1980s–", "movement": "كوارتز ديچيتال", "ck": "casio", "price": null}, {"id": "casio-mq24", "brand": "Casio", "model": "MQ-24", "ref": "MQ-24", "years": "2000s–", "movement": "كوارتز", "ck": "casio", "price": null}, {"id": "orient-bambino", "brand": "Orient", "model": "Bambino", "ref": "FAC0000x", "years": "2012–", "movement": "أوتوماتيك F6724", "ck": "orient", "price": {"lo": 29, "hi": 236, "cur": "$", "n": 30, "listings": 699, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=orient%20bambino&dosearch=true&searchexplain=1"}}, {"id": "orient-ray2", "brand": "Orient", "model": "Ray II", "ref": "FAA0200", "years": "2016–", "movement": "أوتوماتيك F6922", "ck": "orient", "price": {"lo": 100, "hi": 428, "cur": "$", "n": 16, "listings": 13, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=orient%20ray%20ii&dosearch=true&searchexplain=1"}}, {"id": "orient-mako2", "brand": "Orient", "model": "Mako II", "ref": "FAA0200", "years": "2016–", "movement": "أوتوماتيك F6922", "ck": "orient", "price": null}, {"id": "citizen-ny0040", "brand": "Citizen", "model": "NY0040 Promaster", "ref": "NY0040", "years": "1990s–", "movement": "أوتوماتيك 8203", "ck": "citizen", "price": {"lo": 54, "hi": 295, "cur": "$", "n": 30, "listings": 39, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=citizen%20ny0040&dosearch=true&searchexplain=1"}}, {"id": "citizen-bm8180", "brand": "Citizen", "model": "BM8180 Eco-Drive", "ref": "BM8180", "years": "2000s–", "movement": "إيكو درايف", "ck": "citizen", "price": null}, {"id": "citizen-eagle7", "brand": "Citizen", "model": "Eagle 7", "ref": "8200", "years": "1970s–80s", "movement": "أوتوماتيك 8200", "ck": "citizen", "price": null}, {"id": "vostok-amphibia", "brand": "Vostok", "model": "Amphibia", "ref": "420/710", "years": "1980s–", "movement": "أوتوماتيك 2416B", "ck": "vostok", "price": {"lo": 100, "hi": 279, "cur": "$", "n": 30, "listings": 101, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=vostok%20amphibia&dosearch=true&searchexplain=1"}}, {"id": "vostok-komandirskie", "brand": "Vostok", "model": "Komandirskie", "ref": "2414", "years": "1980s–", "movement": "يدوي/أوتوماتيك", "ck": "vostok", "price": null}, {"id": "invicta-8926", "brand": "Invicta", "model": "Pro Diver 8926", "ref": "8926", "years": "1990s–", "movement": "أوتوماتيك NH35", "ck": "invicta", "price": {"lo": 38, "hi": 200, "cur": "$", "n": 30, "listings": 46, "date": "2026-12-21", "src": "Chrono24", "url": "https://www.chrono24.com/search/index.htm?query=invicta%20pro%20diver&dosearch=true&searchexplain=1"}}, {"id": "ruhla-vintage", "brand": "Ruhla", "model": "Ruhla (GDR)", "ref": "UMF 24/26", "years": "1960s–80s", "movement": "يدوي", "ck": "ruhla", "price": null}, {"id": "ruhla-digital", "brand": "Ruhla", "model": "Ruhla Digital", "ref": "—", "years": "1970s–80s", "movement": "كوارتز ديچيتال", "ck": "ruhla", "price": null}, {"id": "omega-seamaster-v", "brand": "Omega", "model": "Seamaster Vintage", "ref": "5xx / 6xx", "years": "1950s–70s", "movement": "أوتوماتيك/يدوي", "ck": "swiss", "price": null}, {"id": "tissot-pr516", "brand": "Tissot", "model": "PR 516", "ref": "781", "years": "1960s–70s", "movement": "أوتوماتيك", "ck": "swiss", "price": null}, {"id": "certina-ds", "brand": "Certina", "model": "DS", "ref": "25-651", "years": "1960s–70s", "movement": "أوتوماتيك", "ck": "swiss", "price": null}, {"id": "enicar-sherpa", "brand": "Enicar", "model": "Sherpa", "ref": "AR 1145", "years": "1960s", "movement": "أوتوماتيك", "ck": "swiss", "price": null}, {"id": "rolex-sub-fake", "brand": "Rolex", "model": "Submariner (نسخة مقلدة)", "ref": "—", "years": "—", "movement": "—", "ck": "fake", "price": null}, {"id": "omega-speed-fake", "brand": "Omega", "model": "Speedmaster (نسخة مقلدة)", "ref": "—", "years": "—", "movement": "—", "ck": "fake", "price": null}, {"id": "cartier-santos-fake", "brand": "Cartier", "model": "Santos (نسخة مقلدة)", "ref": "—", "years": "—", "movement": "—", "ck": "fake", "price": null}, {"id": "tag-carrera", "brand": "TAG Heuer", "model": "Carrera", "ref": "—", "years": "1990s–", "movement": "أوتوماتيك/كوارتز", "ck": "fake", "price": null}], "checks": {"seiko": ["الديال: كتابة SEIKO و AUTOMATIC و عدد الجواهر مصفوفة بدقة، بلا خشونة فالطبعة.", "الظهر: رقم المرجع مطبوع، مثال 7S26-0020، ورقم السيريال على الحد.", "الحركة: 7S26 / 4R36 مطبوع على الروتور، ماشي لاصق ولا محفور باليد.", "الكورونة: فـ SKX الأصلية الكورونة بلا لوگو وكتدور بسلاسة.", "اللوم: Lumibrite أصلي كيشعل بسرعة وكيبقى، والتقليد كيبان باهت.", "السيريال: أول رقم كيدل على السنة والشهر، قارنو مع المرجع."], "casio": ["الديال: كتابة CASIO حادة ومسافات منتظمة، و WR مطبوعة ماشي لاصقة.", "الظهر: 4 براغي فـ G-Shock، والكتابة محفورة ماشي مطبوعة بالحبر.", "البيپ والإضاءة: الصوت ضعيف ومضبوط، والإضاءة خضراء موحدة.", "الأزرار: كترجع بسرعة وبلا خشونة.", "الوزن والريزين: أصلي خفيف وماشي لامع بزاف.", "رقم الموديل على الظهر كيطابق اللي فالعلبة."], "orient": ["الديال: شعار Orient مطبوع بدقة، والكتابة مصفوفة.", "الحركة: F6724 / F6922 مطبوعة على الروتور.", "الكورونة: مسننة بدقة وفـ 3 عشية.", "العقارب والمؤشرات: مطبقة ماشي مرسومة.", "الظهر: زجاج معدني فـ الدايفر والكتابة محفورة.", "السيريال على الحد الأخير، قارنو مع العلبة."], "citizen": ["الديال: شعار Citizen والتكنولوجيا مطبوعة بدقة.", "الحركة: 8203 / 8200 محفورة، والروتور عليه كتابة واضحة.", "Eco-Drive: الخلية تحت الديال كتبان كشبكة دقيقة.", "الظهر: أرقام الموديل محفورة ومطابقة.", "اللوم: كيشعل بسرعة.", "السيريال والضمان كيتطابقو."], "vostok": ["الديال: كتابة Vostok بخط روسي واضح.", "الحركة: 2416B / 2414 محفورة، ماشي حركة صينية.", "الكورونة: فـ Amphibia فـ 3 عشية وكتقفل.", "الظهر: غطاء معدني بحلقة والكتابة سيريلية محفورة.", "الوزن: ثقيل، والتقليد خفيف.", "تفاصيل الديال (سفينة، غواص) مطبوعة بدقة."], "invicta": ["الديال: الشعار والكتابة بدقة، بلا أخطاء إملائية.", "الحركة: NH35A ديال سايكو كتبان على الروتور.", "الظهر: محفور برقم الموديل 8926.", "الوزن: ستيل ثقيل.", "البيزل: كيدور بـ 120 نقرة بلا لعب.", "الكارت والعلبة الأصلية."], "ruhla": ["الديال: كتابة Ruhla / UMF بخط ألماني شرقي قديم.", "الحركة: UMF 24/26 نحيفة بزاف.", "الظهر: كتابة GDR محفورة.", "الكيس: كروم رقيق، الصدأ علامة مقلدة.", "العقارب رقيقة ومتوازية بلا لوم.", "الوزن خفيف بزاف."], "swiss": ["الديال: خط العلامة أصلي بلا أخطاء.", "الحركة: رقم الكاليبر محفور على الجسر.", "الظهر: الكتابة داخل الغطاء محفورة.", "العقارب مطابقة للعصر.", "الكريستال أكريليك ولا زجاج أصلي.", "السيريال والكاليبر قارنهم مع قواعد البيانات."], "fake": ["الوزن: الأصلي ثقيل ومتوازن، التقليد خفيف.", "الديال: الطبعة والمسافات واللوگو، كارن مع الصورة الرسمية.", "الحركة: النسخ المقلدة كتستعمل حركات رخيصة.", "الظهر: الحفر والسيريال، الأصلي محفور ماشي مطبوع.", "الكيس: جودة الستيل والحواف.", "السعر المنخفض بزاف على السوق إشارة حمراء."]}, "built": "2026-12-21"};
+var DATA={
+ "models": [
+  {
+   "id": "seiko-skx007",
+   "brand": "Seiko",
+   "model": "SKX007",
+   "ref": "7S26-0020",
+   "years": "1996–2019",
+   "movement": "أوتوماتيك 7S26",
+   "ck": "seiko",
+   "price": {
+    "lo": 203,
+    "hi": 691,
+    "cur": "$",
+    "n": 30,
+    "listings": 58,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=seiko%20skx007&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 358,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-19",
+    "url": "https://watchcharts.com/watch_model/37-seiko-skx007/overview"
+   }
+  },
+  {
+   "id": "seiko-snk809",
+   "brand": "Seiko",
+   "model": "SNK809",
+   "ref": "7S26-02J0",
+   "years": "2008–2022",
+   "movement": "أوتوماتيك 7S26",
+   "ck": "seiko",
+   "price": {
+    "lo": 38,
+    "hi": 346,
+    "cur": "$",
+    "n": 20,
+    "listings": 12,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=seiko%20snk809&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 156,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-19",
+    "url": "https://watchcharts.com/watch_model/474-seiko-5-snk809/overview"
+   }
+  },
+  {
+   "id": "seiko-srpd55",
+   "brand": "Seiko",
+   "model": "SRPD55 (5 Sports)",
+   "ref": "4R36-07G0",
+   "years": "2019–",
+   "movement": "أوتوماتيك 4R36",
+   "ck": "seiko",
+   "price": {
+    "lo": 32,
+    "hi": 795,
+    "cur": "$",
+    "n": 30,
+    "listings": 26,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=seiko%20srpd55&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 211,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-19",
+    "url": "https://watchcharts.com/watch_model/1657-seiko-5-sports-srpd55/overview"
+   }
+  },
+  {
+   "id": "seiko-skx009",
+   "brand": "Seiko",
+   "model": "SKX009",
+   "ref": "7S26-0020",
+   "years": "1996–2019",
+   "movement": "أوتوماتيك 7S26",
+   "ck": "seiko",
+   "price": null
+  },
+  {
+   "id": "seiko-snxs79",
+   "brand": "Seiko",
+   "model": "SNXS79",
+   "ref": "7S26-05B0",
+   "years": "2000s",
+   "movement": "أوتوماتيك 7S26",
+   "ck": "seiko",
+   "price": null
+  },
+  {
+   "id": "seiko-7009",
+   "brand": "Seiko",
+   "model": "Seiko 5 7009",
+   "ref": "7009A",
+   "years": "1970s–80s",
+   "movement": "أوتوماتيك 7009",
+   "ck": "seiko",
+   "price": null
+  },
+  {
+   "id": "casio-f91w",
+   "brand": "Casio",
+   "model": "F-91W",
+   "ref": "F91",
+   "years": "1989–",
+   "movement": "كوارتز ديچيتال",
+   "ck": "casio",
+   "price": {
+    "lo": 30,
+    "hi": 124,
+    "cur": "$",
+    "n": 30,
+    "listings": 51,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=casio%20f-91w&dosearch=true&searchexplain=1"
+   }
+  },
+  {
+   "id": "casio-dw5600",
+   "brand": "Casio",
+   "model": "G-Shock DW-5600",
+   "ref": "DW-5600",
+   "years": "1987–",
+   "movement": "كوارتز ديچيتال",
+   "ck": "casio",
+   "price": {
+    "lo": 38,
+    "hi": 384,
+    "cur": "$",
+    "n": 30,
+    "listings": 296,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=casio%20g-shock%20dw-5600&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 62,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-18",
+    "url": "https://watchcharts.com/watch_model/53498-casio-g-shock-dw5600ue/overview"
+   }
+  },
+  {
+   "id": "casio-mdv106",
+   "brand": "Casio",
+   "model": "MDV106 (Duro)",
+   "ref": "MDV106",
+   "years": "2010s–",
+   "movement": "كوارتز",
+   "ck": "casio",
+   "price": {
+    "lo": 16,
+    "hi": 134,
+    "cur": "$",
+    "n": 22,
+    "listings": 15,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=casio%20mdv106&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 67,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-20",
+    "url": "https://watchcharts.com/watch_model/123-casio-mdv106/overview"
+   }
+  },
+  {
+   "id": "casio-a158w",
+   "brand": "Casio",
+   "model": "A158W",
+   "ref": "A158",
+   "years": "1980s–",
+   "movement": "كوارتز ديچيتال",
+   "ck": "casio",
+   "price": null
+  },
+  {
+   "id": "casio-mq24",
+   "brand": "Casio",
+   "model": "MQ-24",
+   "ref": "MQ-24",
+   "years": "2000s–",
+   "movement": "كوارتز",
+   "ck": "casio",
+   "price": null
+  },
+  {
+   "id": "orient-bambino",
+   "brand": "Orient",
+   "model": "Bambino",
+   "ref": "FAC0000x",
+   "years": "2012–",
+   "movement": "أوتوماتيك F6724",
+   "ck": "orient",
+   "price": {
+    "lo": 29,
+    "hi": 236,
+    "cur": "$",
+    "n": 30,
+    "listings": 699,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=orient%20bambino&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 115,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-19",
+    "url": "https://watchcharts.com/watch_model/80-orient-2nd-generation-bambino-version-1-ac00005w/overview"
+   }
+  },
+  {
+   "id": "orient-ray2",
+   "brand": "Orient",
+   "model": "Ray II",
+   "ref": "FAA0200",
+   "years": "2016–",
+   "movement": "أوتوماتيك F6922",
+   "ck": "orient",
+   "price": {
+    "lo": 100,
+    "hi": 428,
+    "cur": "$",
+    "n": 16,
+    "listings": 13,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=orient%20ray%20ii&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 145,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-19",
+    "url": "https://watchcharts.com/watch_model/352-orient-ray-ii-aa02004b/overview"
+   }
+  },
+  {
+   "id": "orient-mako2",
+   "brand": "Orient",
+   "model": "Mako II",
+   "ref": "FAA0200",
+   "years": "2016–",
+   "movement": "أوتوماتيك F6922",
+   "ck": "orient",
+   "price": null
+  },
+  {
+   "id": "citizen-ny0040",
+   "brand": "Citizen",
+   "model": "NY0040 Promaster",
+   "ref": "NY0040",
+   "years": "1990s–",
+   "movement": "أوتوماتيك 8203",
+   "ck": "citizen",
+   "price": {
+    "lo": 54,
+    "hi": 295,
+    "cur": "$",
+    "n": 30,
+    "listings": 39,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=citizen%20ny0040&dosearch=true&searchexplain=1"
+   },
+   "sold": {
+    "v": 249,
+    "cur": "$",
+    "src": "WatchCharts",
+    "date": "2026-12-19",
+    "url": "https://watchcharts.com/watch_model/213-citizen-promaster-ny0040-09w/overview"
+   }
+  },
+  {
+   "id": "citizen-bm8180",
+   "brand": "Citizen",
+   "model": "BM8180 Eco-Drive",
+   "ref": "BM8180",
+   "years": "2000s–",
+   "movement": "إيكو درايف",
+   "ck": "citizen",
+   "price": null
+  },
+  {
+   "id": "citizen-eagle7",
+   "brand": "Citizen",
+   "model": "Eagle 7",
+   "ref": "8200",
+   "years": "1970s–80s",
+   "movement": "أوتوماتيك 8200",
+   "ck": "citizen",
+   "price": null
+  },
+  {
+   "id": "vostok-amphibia",
+   "brand": "Vostok",
+   "model": "Amphibia",
+   "ref": "420/710",
+   "years": "1980s–",
+   "movement": "أوتوماتيك 2416B",
+   "ck": "vostok",
+   "price": {
+    "lo": 100,
+    "hi": 279,
+    "cur": "$",
+    "n": 30,
+    "listings": 101,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=vostok%20amphibia&dosearch=true&searchexplain=1"
+   }
+  },
+  {
+   "id": "vostok-komandirskie",
+   "brand": "Vostok",
+   "model": "Komandirskie",
+   "ref": "2414",
+   "years": "1980s–",
+   "movement": "يدوي/أوتوماتيك",
+   "ck": "vostok",
+   "price": null
+  },
+  {
+   "id": "invicta-8926",
+   "brand": "Invicta",
+   "model": "Pro Diver 8926",
+   "ref": "8926",
+   "years": "1990s–",
+   "movement": "أوتوماتيك NH35",
+   "ck": "invicta",
+   "price": {
+    "lo": 38,
+    "hi": 200,
+    "cur": "$",
+    "n": 30,
+    "listings": 46,
+    "date": "2026-12-21",
+    "src": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?query=invicta%20pro%20diver&dosearch=true&searchexplain=1"
+   }
+  },
+  {
+   "id": "ruhla-vintage",
+   "brand": "Ruhla",
+   "model": "Ruhla (GDR)",
+   "ref": "UMF 24/26",
+   "years": "1960s–80s",
+   "movement": "يدوي",
+   "ck": "ruhla",
+   "price": null
+  },
+  {
+   "id": "ruhla-digital",
+   "brand": "Ruhla",
+   "model": "Ruhla Digital",
+   "ref": "—",
+   "years": "1970s–80s",
+   "movement": "كوارتز ديچيتال",
+   "ck": "ruhla",
+   "price": null
+  },
+  {
+   "id": "omega-seamaster-v",
+   "brand": "Omega",
+   "model": "Seamaster Vintage",
+   "ref": "5xx / 6xx",
+   "years": "1950s–70s",
+   "movement": "أوتوماتيك/يدوي",
+   "ck": "swiss",
+   "price": null
+  },
+  {
+   "id": "tissot-pr516",
+   "brand": "Tissot",
+   "model": "PR 516",
+   "ref": "781",
+   "years": "1960s–70s",
+   "movement": "أوتوماتيك",
+   "ck": "swiss",
+   "price": null
+  },
+  {
+   "id": "certina-ds",
+   "brand": "Certina",
+   "model": "DS",
+   "ref": "25-651",
+   "years": "1960s–70s",
+   "movement": "أوتوماتيك",
+   "ck": "swiss",
+   "price": null
+  },
+  {
+   "id": "enicar-sherpa",
+   "brand": "Enicar",
+   "model": "Sherpa",
+   "ref": "AR 1145",
+   "years": "1960s",
+   "movement": "أوتوماتيك",
+   "ck": "swiss",
+   "price": null
+  },
+  {
+   "id": "rolex-sub-fake",
+   "brand": "Rolex",
+   "model": "Submariner (نسخة مقلدة)",
+   "ref": "—",
+   "years": "—",
+   "movement": "—",
+   "ck": "fake",
+   "price": null
+  },
+  {
+   "id": "omega-speed-fake",
+   "brand": "Omega",
+   "model": "Speedmaster (نسخة مقلدة)",
+   "ref": "—",
+   "years": "—",
+   "movement": "—",
+   "ck": "fake",
+   "price": null
+  },
+  {
+   "id": "cartier-santos-fake",
+   "brand": "Cartier",
+   "model": "Santos (نسخة مقلدة)",
+   "ref": "—",
+   "years": "—",
+   "movement": "—",
+   "ck": "fake",
+   "price": null
+  },
+  {
+   "id": "tag-carrera",
+   "brand": "TAG Heuer",
+   "model": "Carrera",
+   "ref": "—",
+   "years": "1990s–",
+   "movement": "أوتوماتيك/كوارتز",
+   "ck": "fake",
+   "price": null
+  }
+ ],
+ "checks": {
+  "seiko": [
+   "الديال: كتابة SEIKO و AUTOMATIC و عدد الجواهر مصفوفة بدقة، بلا خشونة فالطبعة.",
+   "الظهر: رقم المرجع مطبوع، مثال 7S26-0020، ورقم السيريال على الحد.",
+   "الحركة: 7S26 / 4R36 مطبوع على الروتور، ماشي لاصق ولا محفور باليد.",
+   "الكورونة: فـ SKX الأصلية الكورونة بلا لوگو وكتدور بسلاسة.",
+   "اللوم: Lumibrite أصلي كيشعل بسرعة وكيبقى، والتقليد كيبان باهت.",
+   "السيريال: أول رقم كيدل على السنة والشهر، قارنو مع المرجع."
+  ],
+  "casio": [
+   "الديال: كتابة CASIO حادة ومسافات منتظمة، و WR مطبوعة ماشي لاصقة.",
+   "الظهر: 4 براغي فـ G-Shock، والكتابة محفورة ماشي مطبوعة بالحبر.",
+   "البيپ والإضاءة: الصوت ضعيف ومضبوط، والإضاءة خضراء موحدة.",
+   "الأزرار: كترجع بسرعة وبلا خشونة.",
+   "الوزن والريزين: أصلي خفيف وماشي لامع بزاف.",
+   "رقم الموديل على الظهر كيطابق اللي فالعلبة."
+  ],
+  "orient": [
+   "الديال: شعار Orient مطبوع بدقة، والكتابة مصفوفة.",
+   "الحركة: F6724 / F6922 مطبوعة على الروتور.",
+   "الكورونة: مسننة بدقة وفـ 3 عشية.",
+   "العقارب والمؤشرات: مطبقة ماشي مرسومة.",
+   "الظهر: زجاج معدني فـ الدايفر والكتابة محفورة.",
+   "السيريال على الحد الأخير، قارنو مع العلبة."
+  ],
+  "citizen": [
+   "الديال: شعار Citizen والتكنولوجيا مطبوعة بدقة.",
+   "الحركة: 8203 / 8200 محفورة، والروتور عليه كتابة واضحة.",
+   "Eco-Drive: الخلية تحت الديال كتبان كشبكة دقيقة.",
+   "الظهر: أرقام الموديل محفورة ومطابقة.",
+   "اللوم: كيشعل بسرعة.",
+   "السيريال والضمان كيتطابقو."
+  ],
+  "vostok": [
+   "الديال: كتابة Vostok بخط روسي واضح.",
+   "الحركة: 2416B / 2414 محفورة، ماشي حركة صينية.",
+   "الكورونة: فـ Amphibia فـ 3 عشية وكتقفل.",
+   "الظهر: غطاء معدني بحلقة والكتابة سيريلية محفورة.",
+   "الوزن: ثقيل، والتقليد خفيف.",
+   "تفاصيل الديال (سفينة، غواص) مطبوعة بدقة."
+  ],
+  "invicta": [
+   "الديال: الشعار والكتابة بدقة، بلا أخطاء إملائية.",
+   "الحركة: NH35A ديال سايكو كتبان على الروتور.",
+   "الظهر: محفور برقم الموديل 8926.",
+   "الوزن: ستيل ثقيل.",
+   "البيزل: كيدور بـ 120 نقرة بلا لعب.",
+   "الكارت والعلبة الأصلية."
+  ],
+  "ruhla": [
+   "الديال: كتابة Ruhla / UMF بخط ألماني شرقي قديم.",
+   "الحركة: UMF 24/26 نحيفة بزاف.",
+   "الظهر: كتابة GDR محفورة.",
+   "الكيس: كروم رقيق، الصدأ علامة مقلدة.",
+   "العقارب رقيقة ومتوازية بلا لوم.",
+   "الوزن خفيف بزاف."
+  ],
+  "swiss": [
+   "الديال: خط العلامة أصلي بلا أخطاء.",
+   "الحركة: رقم الكاليبر محفور على الجسر.",
+   "الظهر: الكتابة داخل الغطاء محفورة.",
+   "العقارب مطابقة للعصر.",
+   "الكريستال أكريليك ولا زجاج أصلي.",
+   "السيريال والكاليبر قارنهم مع قواعد البيانات."
+  ],
+  "fake": [
+   "الوزن: الأصلي ثقيل ومتوازن، التقليد خفيف.",
+   "الديال: الطبعة والمسافات واللوگو، كارن مع الصورة الرسمية.",
+   "الحركة: النسخ المقلدة كتستعمل حركات رخيصة.",
+   "الظهر: الحفر والسيريال، الأصلي محفور ماشي مطبوع.",
+   "الكيس: جودة الستيل والحواف.",
+   "السعر المنخفض بزاف على السوق إشارة حمراء."
+  ]
+ },
+ "built": "2026-12-21",
+ "fx": {
+  "usd_mad": 10.35,
+  "date": "2026-12-21",
+  "src": "exchangerate-api.com"
+ }
+};
 var $=function(i){return document.getElementById(i)};
+function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ') }
+function mad(usd){ return Math.round(usd*DATA.fx.usd_mad/10)*10 }
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(m){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]})}
 var state={q:'',brand:'',view:'home'};
 var BRANDS=[['','الكل'],['Seiko','Seiko'],['Casio','Casio'],['Orient','Orient'],['Citizen','Citizen'],['Ruhla','Ruhla'],['Vostok','Vostok'],['Invicta','Invicta'],['Rolex','Rolex'],['Omega','Omega'],['Cartier','Cartier'],['TAG Heuer','TAG Heuer'],['Tissot','Tissot'],['Certina','Certina'],['Enicar','Enicar']];
@@ -125,7 +671,8 @@ function renderList(){
     var p=m.price;
     return '<div class="row" data-id="'+esc(m.id)+'">'+
       '<div class="t"><div class="b">'+esc(m.brand)+'</div><div class="m">'+esc(m.model)+'</div>'+
-      '<div class="p">'+(p? ('<span dir="ltr">'+p.cur+p.lo+' – '+p.cur+p.hi+'</span> · '+p.listings+' إعلان') : 'ما عندناش أرقام')+'</div></div>'+
+      '<div class="p">'+(p? ('<span dir="ltr">'+p.cur+p.lo+' – '+p.cur+p.hi+'</span> · '+p.listings+' إعلان') : 'ما عندناش أرقام')+'</div>'+
+      (p? '<div class="p2"><span dir="ltr">≈ '+fmt(mad(p.lo))+' – '+fmt(mad(p.hi))+' د.م</span></div>' : '')+'</div>'+
       '<div class="v '+(p?'have':'no')+'">'+(p?'عندنا':'ما كاينش')+'</div></div>';
   }).join('') : '<div class="empty">ما لقيناش شي حاجة بهاد الاسم. جرب ماركة ولا رقم مرجع.</div>';
   Array.prototype.forEach.call($('list').querySelectorAll('.row'),function(el){
@@ -139,14 +686,21 @@ function openDetail(id){
   var priceBlock;
   if(m.price){
     var p=m.price;
+    var sold=m.sold;
+    var stateTxt = sold ? 'بلا رقم حسب الحالة' : 'ما عندناش أرقام مبيوعة';
     priceBlock='<div class="card"><div class="range">'+p.cur+p.lo+' – '+p.cur+p.hi+'</div>'+
+      '<div class="mad"><span dir="ltr">≈ '+fmt(mad(p.lo))+' – '+fmt(mad(p.hi))+'</span> د.م</div>'+
+      '<div class="fx">الصرف: <span dir="ltr">1$ = '+DATA.fx.usd_mad+' د.م</span> · <span dir="ltr">'+esc(DATA.fx.date)+'</span> · '+esc(DATA.fx.src)+'</div>'+
       '<div class="rnote">'+p.listings+' إعلان معروض فـ '+esc(p.src)+' · النطاق من '+p.n+' ثمن · <span dir="ltr">'+esc(p.date)+'</span></div>'+
       '<a class="src" target="_blank" rel="noopener" href="'+esc(p.url)+'">شوف الإعلانات فـ '+esc(p.src)+' ↗</a>'+
+      (sold? '<div class="sold"><div>ثمن المبيوع: <span class="big" dir="ltr">'+sold.cur+sold.v+'</span> <span class="big" dir="ltr">≈ '+fmt(mad(sold.v))+' د.م</span></div>'+
+        '<div class="rnote">تقدير WatchCharts من مبيوعات حقيقية، ماشي سعر معروض · <span dir="ltr">'+esc(sold.date)+'</span> · <a target="_blank" rel="noopener" href="'+esc(sold.url)+'">WatchCharts ↗</a></div></div>' : '')+
       '<div style="margin-top:12px">'+
-        '<div class="state"><span class="lbl">كيفما لقيتها، ما خداماش</span><span class="val">ما عندناش أرقام مبيوعة</span></div>'+
-        '<div class="state"><span class="lbl">خدامة، مهلوكة</span><span class="val">ما عندناش أرقام مبيوعة</span></div>'+
-        '<div class="state"><span class="lbl">خدامة، حالة مزيانة</span><span class="val">ما عندناش أرقام مبيوعة</span></div>'+
-      '</div></div>';
+        '<div class="state"><span class="lbl">كيفما لقيتها، ما خداماش</span><span class="val">'+stateTxt+'</span></div>'+
+        '<div class="state"><span class="lbl">خدامة، مهلوكة</span><span class="val">'+stateTxt+'</span></div>'+
+        '<div class="state"><span class="lbl">خدامة، حالة مزيانة</span><span class="val">'+stateTxt+'</span></div>'+
+      '</div>'+
+      '<div class="fx">التفصيل حسب الحالة مازال ما عندناش ليه داتا. الرقم فوق هو ثمن السوق، ماشي ثمن حالتك.</div></div>';
   } else {
     priceBlock='<div class="card"><div class="na">ما عندناش أرقام</div><div class="rnote" style="text-align:center">ما لقيناش إعلانات معروضة كافيين لهاد الموديل باش نعطيو نطاق. ما كنخترعوش ثمن.</div></div>';
   }
