@@ -37,6 +37,7 @@ header p{font-size:11.5px;color:#6B7280;margin-top:2px}
 .card{background:#fff;border:1px solid #ECEEF2;border-radius:18px;padding:14px;margin-bottom:10px}
 .card h3{font-size:17px;font-weight:700}
 .card .meta{font-size:11.5px;color:#8A9099;margin-top:3px}
+.kv .k{font-weight:700;color:#111827}
 .kv{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;border-bottom:1px dashed #EEF0F3}
 .kv:last-child{border:0}
 .kv b{font-weight:600;color:#6B7280}
@@ -707,9 +708,9 @@ function openDetail(id){
   }
   var full=(m.model.toLowerCase().indexOf(m.brand.toLowerCase())===0)?m.model:(m.brand+' '+m.model);
   $('dBody').innerHTML='<div class="card"><h3>'+esc(full)+'</h3><div class="meta">'+esc(m.ref)+' · '+esc(m.years)+'</div>'+
-    '<div style="margin-top:10px"><div class="kv"><b>الحركة</b><span>'+esc(m.movement)+'</span></div>'+
-    '<div class="kv"><b>المرجع</b><span dir="ltr">'+esc(m.ref)+'</span></div>'+
-    '<div class="kv"><b>سنوات الصنع</b><span dir="ltr">'+esc(m.years)+'</span></div></div></div>'+
+    '<div style="margin-top:10px"><div class="kv"><span class="k">الحركة</span><span>'+esc(m.movement)+'</span></div>'+
+    '<div class="kv"><span class="k">المرجع</span><span dir="ltr">'+esc(m.ref)+'</span></div>'+
+    '<div class="kv"><span class="k">سنوات الصنع</span><span dir="ltr">'+esc(m.years)+'</span></div></div></div>'+
     priceBlock+
     '<div class="card"><h3 style="font-size:14px;margin-bottom:6px">شنو تشيك بيدك (خاص بهاد الماركة)</h3>'+checks+'</div>'+
     '<button class="ghost" id="addFromDetail">زيدها لساعاتي</button>';
