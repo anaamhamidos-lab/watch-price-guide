@@ -40,7 +40,7 @@ header p{font-size:11.5px;color:#6B7280;margin-top:2px}
 .kv{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;border-bottom:1px dashed #EEF0F3}
 .kv:last-child{border:0}
 .kv b{font-weight:600;color:#6B7280}
-.range{font-size:26px;font-weight:800;color:#0F172A;letter-spacing:-.5px}
+.range{font-size:26px;font-weight:800;color:#0F172A;letter-spacing:-.5px;direction:ltr;text-align:right;unicode-bidi:isolate}
 .rnote{font-size:11px;color:#8A9099;margin-top:4px}
 .src{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#B42318;text-decoration:none;margin-top:8px;font-weight:600}
 .state{display:flex;align-items:center;gap:9px;padding:9px 0;border-top:1px dashed #EEF0F3;font-size:12.5px}
@@ -125,7 +125,7 @@ function renderList(){
     var p=m.price;
     return '<div class="row" data-id="'+esc(m.id)+'">'+
       '<div class="t"><div class="b">'+esc(m.brand)+'</div><div class="m">'+esc(m.model)+'</div>'+
-      '<div class="p">'+(p? (p.cur+p.lo+' – '+p.cur+p.hi+' · '+p.listings+' إعلان') : 'ما عندناش أرقام')+'</div></div>'+
+      '<div class="p">'+(p? ('<span dir="ltr">'+p.cur+p.lo+' – '+p.cur+p.hi+'</span> · '+p.listings+' إعلان') : 'ما عندناش أرقام')+'</div></div>'+
       '<div class="v '+(p?'have':'no')+'">'+(p?'عندنا':'ما كاينش')+'</div></div>';
   }).join('') : '<div class="empty">ما لقيناش شي حاجة بهاد الاسم. جرب ماركة ولا رقم مرجع.</div>';
   Array.prototype.forEach.call($('list').querySelectorAll('.row'),function(el){
@@ -140,7 +140,7 @@ function openDetail(id){
   if(m.price){
     var p=m.price;
     priceBlock='<div class="card"><div class="range">'+p.cur+p.lo+' – '+p.cur+p.hi+'</div>'+
-      '<div class="rnote">'+p.listings+' إعلان معروض فـ '+esc(p.src)+' · كنّاخدو النطاق من '+p.n+' ثمن · '+esc(p.date)+'</div>'+
+      '<div class="rnote">'+p.listings+' إعلان معروض فـ '+esc(p.src)+' · النطاق من '+p.n+' ثمن · <span dir="ltr">'+esc(p.date)+'</span></div>'+
       '<a class="src" target="_blank" rel="noopener" href="'+esc(p.url)+'">شوف الإعلانات فـ '+esc(p.src)+' ↗</a>'+
       '<div style="margin-top:12px">'+
         '<div class="state"><span class="lbl">كيفما لقيتها، ما خداماش</span><span class="val">ما عندناش أرقام مبيوعة</span></div>'+
@@ -152,8 +152,8 @@ function openDetail(id){
   }
   $('dBody').innerHTML='<div class="card"><h3>'+esc(m.brand)+' '+esc(m.model)+'</h3><div class="meta">'+esc(m.ref)+' · '+esc(m.years)+'</div>'+
     '<div style="margin-top:10px"><div class="kv"><b>الحركة</b><span>'+esc(m.movement)+'</span></div>'+
-    '<div class="kv"><b>المرجع</b><span>'+esc(m.ref)+'</span></div>'+
-    '<div class="kv"><b>سنوات الصنع</b><span>'+esc(m.years)+'</span></div></div></div>'+
+    '<div class="kv"><b>المرجع</b><span dir="ltr">'+esc(m.ref)+'</span></div>'+
+    '<div class="kv"><b>سنوات الصنع</b><span dir="ltr">'+esc(m.years)+'</span></div></div></div>'+
     priceBlock+
     '<div class="card"><h3 style="font-size:14px;margin-bottom:6px">شنو تشيك بيدك (خاص بهاد الماركة)</h3>'+checks+'</div>'+
     '<button class="ghost" id="addFromDetail">زيدها لساعاتي</button>';
